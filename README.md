@@ -1,6 +1,11 @@
 ## Hi there 👋
 
 Welcome to my GitHub Profile
+
+💬 Ask me about ... Data Migration/Integration and Management, Data Architecture and Governance, AI, ML, Data Reporting/Analytics
+
+📫 How to reach me: ...
+
 <!--
 **hemach-git/hemach-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
