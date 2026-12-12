@@ -2,7 +2,7 @@
 
 Welcome to my GitHub Profile
 
-💬 Ask me about ... Data Migration/Integration and Management, Data Architecture and Governance, AI, ML, Data Reporting/Analytics
+💬 Ask me about ... AI Forward Deployed Engineering, Agentic AI, RAG, responsible AI and Governance, Data Migration/Integration and Management, Data Architecture and Governance, Data Reporting/Analytics
 
 📫 How to reach me: ...
 
